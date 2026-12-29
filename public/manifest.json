@@ -5,11 +5,11 @@
             "assets": [
                 {
                     "alias": "melon",
-                    "src": "/images/melon.png"
+                    "src": "images/melon.png"
                 },
                 {
                     "alias": "number_line",
-                    "src": "/images/numbers.png"
+                    "src": "images/numbers.png"
                 }
             ]
         }

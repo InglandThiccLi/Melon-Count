@@ -41,7 +41,7 @@ function spawnMelon(container, bundle, melonList) {
     TextureStyle.defaultOptions.scaleMode = 'nearest';
 
     // Manifest
-    await Assets.init({manifest: '/manifest.json'});
+    await Assets.init({manifest: `${import.meta.env.BASE_URL}manifest.json`});
 
     // Debug
     initDevtools({app});
