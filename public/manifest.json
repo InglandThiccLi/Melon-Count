@@ -1,0 +1,17 @@
+{
+    "bundles": [
+        {
+            "name": "melon",
+            "assets": [
+                {
+                    "alias": "melon",
+                    "src": "/images/melon.png"
+                },
+                {
+                    "alias": "number_line",
+                    "src": "/images/numbers.png"
+                }
+            ]
+        }
+    ]
+}

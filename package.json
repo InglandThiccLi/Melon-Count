@@ -1,0 +1,23 @@
+{
+  "name": "pixijs-test",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@pixi/sound": "^6.2.0",
+    "howler": "^2.2.4",
+    "pixi-filters": "^6.1.5",
+    "pixi.js": "^8.24.0"
+  },
+  "devDependencies": {
+    "@pixi/devtools": "^2.0.1",
+    "vite": "^8.4.6"
+  }
+}
